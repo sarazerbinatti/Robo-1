@@ -45,13 +45,23 @@ const int QRE_3 = A3;
 const int QRE_4 = A4;
 
 // =====================================================
-// LIMIAR QRE
+// LEITURA QRE
 // =====================================================
 
-const int LIMIAR_1;
-const int LIMIAR_2;
-const int LIMIAR_3;
-const int LIMIAR_4;
+const int VERDE_1 = 910;
+const int VERDE_2 = 930;
+const int VERDE_3 = 940; 
+const int VERDE_4 = 910;
+
+const int BRANCO_1 = 740; 
+const int BRANCO_2 = 735;
+const int BRANCO_3 = 880;
+const int BRANCO_4 = 865;
+
+const int LIMIAR_1 = ceil((VERDE_1 + BRANCO_1)/2);
+const int LIMIAR_2 = ceil((VERDE_2 + BRANCO_2)/2);
+const int LIMIAR_3 = ceil((VERDE_3 + BRANCO_3)/2);
+const int LIMIAR_4 = ceil((VERDE_4 + BRANCO_4)/2);
 
 // =====================================================
 // ULTRASSÔNICOS
