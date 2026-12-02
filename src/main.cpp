@@ -22,7 +22,6 @@ const int IN4_1 = 7;   // Cabo Roxo
 
 const int IN1_2 = 10;  // Cabo Azul    
 const int IN2_2 = 11;  // Cabo Laranja
-
 const int IN3_2 = 12;  // Cabo Amarelo 
 const int IN4_2 = 13;  // Cabo Marrom 
 
@@ -31,7 +30,7 @@ const int IN4_2 = 13;  // Cabo Marrom
 // =====================================================
 
 const int DRIB_IN1 = 30;
-const int DRIB_IN1 = 31; 
+const int DRIB_IN2 = 31; 
 
 // =====================================================
 // QRE
@@ -193,10 +192,10 @@ void loop()
     // LEITURA DOS QRE
     // ==========================
     
-    int q1 = analogRead(QRE_1);
-    int q2 = analogRead(QRE_2);
-    int q3 = analogRead(QRE_3);
-    int q4 = analogRead(QRE_4);
+    // int q1 = analogRead(QRE_1);
+    // int q2 = analogRead(QRE_2);
+    // int q3 = analogRead(QRE_3);
+    // int q4 = analogRead(QRE_4);
     
     // ==========================
     // DEBUG SERIAL (100 ms)
@@ -225,37 +224,37 @@ void loop()
     // // TESTE DOS SENSORES
     // // ==========================
     
-    if (q1 < LIMIAR_1)
-    {
-        setPWM(150, 150, 150, 150);
-        mov_tras();
-        delay(150);
-        return;
-    }
+    // if (q1 < LIMIAR_1)
+    // {
+    //     setPWM(150, 150, 150, 150);
+    //     mov_tras();
+    //     delay(150);
+    //     return;
+    // }
     
-    if (q2 < LIMIAR_2)
-    {
-        setPWM(150, 150, 150, 150);
-        mov_direita();
-        delay(150);
-        return;
-    }
+    // if (q2 < LIMIAR_2)
+    // {
+    //     setPWM(150, 150, 150, 150);
+    //     mov_direita();
+    //     delay(150);
+    //     return;
+    // }
     
-    if (q3 < LIMIAR_3)
-    {
-        setPWM(150, 150, 150, 150);
-        mov_frente();
-        delay(150);
-        return;
-    }
+    // if (q3 < LIMIAR_3)
+    // {
+    //     setPWM(150, 150, 150, 150);
+    //     mov_frente();
+    //     delay(150);
+    //     return;
+    // }
     
-    if (q4 < LIMIAR_4)
-    {
-        setPWM(150, 150, 150, 150);
-        mov_esquerda();
-        delay(150);
-        return;
-    }
+    // if (q4 < LIMIAR_4)
+    // {
+    //     setPWM(150, 150, 150, 150);
+    //     mov_esquerda();
+    //     delay(150);
+    //     return;
+    // }
         
     InfraredResult InfraredBall = InfraredSeeker::ReadAC();
     
@@ -347,16 +346,16 @@ void loop()
         mov_frente();
     }
 
-    // =================================================
-    // DIREITA FORTE
-    // =================================================
+    // // =================================================
+    // // DIREITA FORTE
+    // // =================================================
 
-    else if (ballDirecao >= 8)
-    {
-        setPWM(100, 100, 100, 100);
+    // else if (ballDirecao >= 8)
+    // {
+    //     setPWM(100, 100, 100, 100);
 
-        giro_direita();
-    }                                                 
+    //     giro_direita();
+    // }                                                 
 
     // aaaaa
     
@@ -401,8 +400,8 @@ void loop()
     //     giro_direita();
     // }
 
-    parar_motores(); 
-
+    
+ 
 }
 
 // =====================================================
